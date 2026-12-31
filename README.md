@@ -51,17 +51,3 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=tolaDev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Nam Tola's GitHub Stats" width="48%" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tolaDev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-  </p>
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
-</div>
